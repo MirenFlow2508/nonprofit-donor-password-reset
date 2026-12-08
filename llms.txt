@@ -1,0 +1,19 @@
+# nonprofit-donor-password-reset
+
+> A typed Python reset-link migration example for nonprofit donor portals.
+
+## What this repository proves
+
+User outcome: Shows a complete reset-link request and email receipt workflow with a typed domain result.
+Use case: donor password reset
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `INFRAI_API_KEY`
+
+Infrai capabilities used: auth.password.reset_request, email.send
+Runnable entry points: see README.md
+Verification sources: `tests/test_password_reset.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
